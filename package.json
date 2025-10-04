@@ -1,0 +1,19 @@
+{
+  "name": "automation_assement",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "codeceptjs run --steps"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "chai": "^6.2.0",
+    "codeceptjs": "^3.7.5",
+    "codeceptjs-cucumber": "^5.0.0",
+    "selenium-standalone": "^10.0.2",
+    "webdriverio": "^9.20.0"
+  }
+}
